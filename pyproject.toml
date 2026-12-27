@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "restaurant-analysis"
+version = "0.1.0"
+description = "A reproducable marketing data science case study for a recently opened fictional Toronto restaurant"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Amit Chandhok" }
+]
+dependencies = [
+    "matplotlib>3.8,<4",
+    "numpy>=1.26,<3",
+    "pandas>2.2,<3",
+    "jupyter>=1,<2",
+    "seaborn>0.13,<1",
+    "ipykernel>=6,<7"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+    "pytest-cov>=5,<7",
+    "ruff>=0.6,<1"
+]
+
+[project.scripts]
+restaurant-analysis = "restaurant_analysis.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]

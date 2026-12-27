@@ -1,0 +1,35 @@
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Python virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor files
+.vscode/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated customer-facing files
+data/raw/**/*.csv
+data/processed/**/*.csv
+data/interim/**/*.csv
+
+# Keep the generated-data folder but ignore its contents
+!data/raw/**/.gitkeep
+!data/processed/.gitkeep
+!data/interim/.gitkeep
